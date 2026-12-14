@@ -23,6 +23,8 @@ def lambda_handler(event, context):
 
     weather_data.sort(key=lambda x: x['cityId'])
 
+    print(f"天気データを{len(weather_data)}件返します")
+
     return {
         "isBase64Encoded": False,
         "statusCode": 200,
